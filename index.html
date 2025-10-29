@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>"Egoism" by Josef Hirsal and Bohumilla Grogerova,</title>
+<style>
+
+  *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: white;
+    font-family: monospace;
+    font-size: 30px;
+    margin: 0;
+  }
+
+  .ja-container {
+    display: grid;
+    grid-template-columns: repeat(10, auto);
+    gap: 2px 14px;
+    line-height: 1.2;
+  }
+
+  /* transicions */
+  .ja {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .ja::after {
+    content: "JA";
+  }
+
+  .ja:hover::after {
+    content: ":/";
+    color: red;
+  }
+
+  /* sols un <3 verd */
+  .ja:nth-child(23):hover::after {
+    content: "<3";
+    color: green;
+  }
+</style>
+</head>
+<body>
+  <div class="ja-container">
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+    <div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div><div class="ja"></div>
+  </div>
+</body>
+</html>
+
